@@ -1,0 +1,452 @@
+{
+  "categories": [
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "name": "Футболки",
+      "slug": "tees",
+      "sort_order": 0
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "name": "Худі",
+      "slug": "hoodies",
+      "sort_order": 1
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "name": "Аксесуари",
+      "slug": "accessories",
+      "sort_order": 2
+    }
+  ],
+  "products": [
+    {
+      "id": "20000000-0000-4000-8000-000000000001",
+      "name": "Graphic Tee 01",
+      "slug": "graphic-tee-01",
+      "description": "Футболка вільного крою з виразним графічним принтом.",
+      "details": "Догляд — делікатне прання за температури 30 °C.",
+      "price": 790,
+      "original_price": null,
+      "category_id": "10000000-0000-4000-8000-000000000001",
+      "available": true,
+      "is_published": true,
+      "is_featured": true,
+      "is_new": true,
+      "sort_order": 0,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "product_images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000001",
+          "product_id": "20000000-0000-4000-8000-000000000001",
+          "path": "/images/tee-2.jpg",
+          "alt": "Graphic Tee 01",
+          "sort_order": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "40000000-0000-4000-8000-000000000001",
+          "product_id": "20000000-0000-4000-8000-000000000001",
+          "size": "S",
+          "color": "Чорний",
+          "color_hex": "#181818",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000002",
+          "product_id": "20000000-0000-4000-8000-000000000001",
+          "size": "M",
+          "color": "Чорний",
+          "color_hex": "#181818",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000003",
+          "product_id": "20000000-0000-4000-8000-000000000001",
+          "size": "L",
+          "color": "Чорний",
+          "color_hex": "#181818",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000004",
+          "product_id": "20000000-0000-4000-8000-000000000001",
+          "size": "XL",
+          "color": "Чорний",
+          "color_hex": "#181818",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000002",
+      "name": "Everyday Hoodie",
+      "slug": "everyday-hoodie",
+      "description": "М’яке худі оверсайз із капюшоном на щодень.",
+      "details": "Догляд — делікатне прання за температури 30 °C.",
+      "price": 1690,
+      "original_price": 1990,
+      "category_id": "10000000-0000-4000-8000-000000000002",
+      "available": true,
+      "is_published": true,
+      "is_featured": true,
+      "is_new": false,
+      "sort_order": 1,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "product_images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000002",
+          "product_id": "20000000-0000-4000-8000-000000000002",
+          "path": "/images/hoodie.jpg",
+          "alt": "Everyday Hoodie",
+          "sort_order": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "40000000-0000-4000-8000-000000000011",
+          "product_id": "20000000-0000-4000-8000-000000000002",
+          "size": "S",
+          "color": "Сірий",
+          "color_hex": "#929292",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000012",
+          "product_id": "20000000-0000-4000-8000-000000000002",
+          "size": "M",
+          "color": "Сірий",
+          "color_hex": "#929292",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000013",
+          "product_id": "20000000-0000-4000-8000-000000000002",
+          "size": "L",
+          "color": "Сірий",
+          "color_hex": "#929292",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000014",
+          "product_id": "20000000-0000-4000-8000-000000000002",
+          "size": "XL",
+          "color": "Сірий",
+          "color_hex": "#929292",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000003",
+      "name": "Studio Sweatshirt",
+      "slug": "studio-sweatshirt",
+      "description": "Світшот вільного силуету з м’якою фактурою.",
+      "details": "Догляд — делікатне прання за температури 30 °C.",
+      "price": 1390,
+      "original_price": null,
+      "category_id": "10000000-0000-4000-8000-000000000002",
+      "available": true,
+      "is_published": true,
+      "is_featured": false,
+      "is_new": true,
+      "sort_order": 2,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "product_images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000003",
+          "product_id": "20000000-0000-4000-8000-000000000003",
+          "path": "/images/hoodie-2.jpg",
+          "alt": "Studio Sweatshirt",
+          "sort_order": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "40000000-0000-4000-8000-000000000021",
+          "product_id": "20000000-0000-4000-8000-000000000003",
+          "size": "S",
+          "color": "Чорний",
+          "color_hex": "#171717",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000022",
+          "product_id": "20000000-0000-4000-8000-000000000003",
+          "size": "M",
+          "color": "Чорний",
+          "color_hex": "#171717",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000023",
+          "product_id": "20000000-0000-4000-8000-000000000003",
+          "size": "L",
+          "color": "Чорний",
+          "color_hex": "#171717",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000024",
+          "product_id": "20000000-0000-4000-8000-000000000003",
+          "size": "XL",
+          "color": "Чорний",
+          "color_hex": "#171717",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000004",
+      "name": "Classic Cap",
+      "slug": "classic-cap",
+      "description": "Легка кепка з регульованою застібкою.",
+      "details": "Догляд — делікатне прання за температури 30 °C.",
+      "price": 590,
+      "original_price": null,
+      "category_id": "10000000-0000-4000-8000-000000000003",
+      "available": true,
+      "is_published": true,
+      "is_featured": false,
+      "is_new": false,
+      "sort_order": 3,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "product_images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000004",
+          "product_id": "20000000-0000-4000-8000-000000000004",
+          "path": "/images/cap.jpg",
+          "alt": "Classic Cap",
+          "sort_order": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "40000000-0000-4000-8000-000000000031",
+          "product_id": "20000000-0000-4000-8000-000000000004",
+          "size": "One size",
+          "color": "Білий",
+          "color_hex": "#eeeeea",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000005",
+      "name": "Canvas Tote",
+      "slug": "canvas-tote",
+      "description": "Містка сумка зі щільної тканини.",
+      "details": "Догляд — делікатне прання за температури 30 °C.",
+      "price": 490,
+      "original_price": null,
+      "category_id": "10000000-0000-4000-8000-000000000003",
+      "available": true,
+      "is_published": true,
+      "is_featured": false,
+      "is_new": true,
+      "sort_order": 4,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "product_images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000005",
+          "product_id": "20000000-0000-4000-8000-000000000005",
+          "path": "/images/bag.jpg",
+          "alt": "Canvas Tote",
+          "sort_order": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "40000000-0000-4000-8000-000000000041",
+          "product_id": "20000000-0000-4000-8000-000000000005",
+          "size": "One size",
+          "color": "Пісочний",
+          "color_hex": "#b19a75",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000006",
+      "name": "Essential Tee",
+      "slug": "essential-tee",
+      "description": "Базова бавовняна футболка прямого крою.",
+      "details": "Догляд — делікатне прання за температури 30 °C.",
+      "price": 690,
+      "original_price": null,
+      "category_id": "10000000-0000-4000-8000-000000000001",
+      "available": true,
+      "is_published": true,
+      "is_featured": false,
+      "is_new": false,
+      "sort_order": 5,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "product_images": [
+        {
+          "id": "30000000-0000-4000-8000-000000000006",
+          "product_id": "20000000-0000-4000-8000-000000000006",
+          "path": "/images/tee.jpg",
+          "alt": "Essential Tee",
+          "sort_order": 0
+        }
+      ],
+      "product_variants": [
+        {
+          "id": "40000000-0000-4000-8000-000000000051",
+          "product_id": "20000000-0000-4000-8000-000000000006",
+          "size": "S",
+          "color": "Білий",
+          "color_hex": "#eeeeea",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000052",
+          "product_id": "20000000-0000-4000-8000-000000000006",
+          "size": "M",
+          "color": "Білий",
+          "color_hex": "#eeeeea",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000053",
+          "product_id": "20000000-0000-4000-8000-000000000006",
+          "size": "L",
+          "color": "Білий",
+          "color_hex": "#eeeeea",
+          "available": true
+        },
+        {
+          "id": "40000000-0000-4000-8000-000000000054",
+          "product_id": "20000000-0000-4000-8000-000000000006",
+          "size": "XL",
+          "color": "Білий",
+          "color_hex": "#eeeeea",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "content": [
+    {
+      "id": "brand_name",
+      "kind": "text",
+      "value": "HEAVEN MERCH",
+      "is_published": true
+    },
+    {
+      "id": "hero_kicker",
+      "kind": "text",
+      "value": "КОЛЕКЦІЯ 01 / 2026",
+      "is_published": true
+    },
+    {
+      "id": "hero_title",
+      "kind": "text",
+      "value": "HEAVEN\nMERCH",
+      "is_published": true
+    },
+    {
+      "id": "hero_description",
+      "kind": "text",
+      "value": "Одяг та аксесуари для тих, хто створює власні правила. Колекція HEAVEN у кожній деталі.",
+      "is_published": true
+    },
+    {
+      "id": "hero_cta",
+      "kind": "text",
+      "value": "Переглянути каталог",
+      "is_published": true
+    },
+    {
+      "id": "hero_image",
+      "kind": "image",
+      "value": "/images/campaign-editorial.jpg",
+      "is_published": true
+    },
+    {
+      "id": "catalog_kicker",
+      "kind": "text",
+      "value": "01 / COLLECTION",
+      "is_published": true
+    },
+    {
+      "id": "catalog_title",
+      "kind": "text",
+      "value": "Каталог",
+      "is_published": true
+    },
+    {
+      "id": "about_kicker",
+      "kind": "text",
+      "value": "02 / ABOUT",
+      "is_published": true
+    },
+    {
+      "id": "about_title",
+      "kind": "text",
+      "value": "Всесвіт HEAVEN",
+      "is_published": true
+    },
+    {
+      "id": "about_body",
+      "kind": "text",
+      "value": "HEAVEN MERCH — колекція одягу й аксесуарів, натхненна простором HEAVEN, музикою та міською культурою. Речі для щоденного самовираження.",
+      "is_published": true
+    },
+    {
+      "id": "about_image",
+      "kind": "image",
+      "value": "/images/studio.jpg",
+      "is_published": true
+    },
+    {
+      "id": "promo_title",
+      "kind": "text",
+      "value": "Залишайся на зв’язку",
+      "is_published": true
+    },
+    {
+      "id": "promo_body",
+      "kind": "text",
+      "value": "Стеж за новинами та новими колекціями HEAVEN.",
+      "is_published": true
+    },
+    {
+      "id": "promo_image",
+      "kind": "image",
+      "value": "/images/hoodie-2.jpg",
+      "is_published": true
+    },
+    {
+      "id": "footer_text",
+      "kind": "text",
+      "value": "© HEAVEN MERCH",
+      "is_published": true
+    },
+    {
+      "id": "contact_email",
+      "kind": "text",
+      "value": "merch@heaven.ua",
+      "is_published": true
+    },
+    {
+      "id": "instagram_url",
+      "kind": "url",
+      "value": "https://www.instagram.com/",
+      "is_published": true
+    },
+    {
+      "id": "telegram_url",
+      "kind": "url",
+      "value": "https://t.me/",
+      "is_published": true
+    }
+  ]
+}
