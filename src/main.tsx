@@ -35,4 +35,4 @@ function AppRoutes() {
     <Route path="*" element={<div className="loading-screen"><div><h1>Сторінку не знайдено</h1><Link className="button primary" to="/">На головну</Link></div></div>}/>
   </Routes>
 }
-createRoot(document.getElementById('root')!).render(<BrowserRouter><ToastProvider><AuthProvider><CatalogProvider><AppRoutes/></CatalogProvider></AuthProvider></ToastProvider></BrowserRouter>)
+createRoot(document.getElementById('root')!).render(<BrowserRouter basename={import.meta.env.BASE_URL}><ToastProvider><AuthProvider><CatalogProvider><AppRoutes/></CatalogProvider></AuthProvider></ToastProvider></BrowserRouter>)

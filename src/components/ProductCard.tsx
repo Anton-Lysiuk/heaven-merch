@@ -7,7 +7,7 @@ import { useCatalog } from '../lib/CatalogContext'
 import type { Product } from '../types/catalog'
 export function responsiveImage(path:string) {
   if (/^\/images\/[^/]+\.jpg$/.test(path) && !path.includes('-640.jpg')) {
-    return {src:imageUrl(path),srcSet:`${path.replace('.jpg','-640.jpg')} 640w, ${path} 1000w`}
+    return {src:imageUrl(path),srcSet:`${imageUrl(path.replace('.jpg','-640.jpg'))} 640w, ${imageUrl(path)} 1000w`}
   }
   return {src:imageUrl(path)}
 }
